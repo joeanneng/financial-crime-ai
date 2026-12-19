@@ -22,6 +22,7 @@ def wallet_features(tx):
     features = sent.join(received, how="outer").join(partners, how="left").fillna(0)
     features["tx_count"] = features["sent_count"] + features["received_count"]
     features["net_flow"] = features["received_total"] - features["sent_total"]
+    features["avg_sent"] = (features["sent_total"] / features["sent_count"]).fillna(0).round(2)
     counts = ["sent_count", "received_count", "tx_count", "counterparties"]
     features[counts] = features[counts].astype("int64")
     return features.rename_axis("wallet").reset_index()
