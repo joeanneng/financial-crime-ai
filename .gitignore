@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# file: .gitignore
+.venv/
+__pycache__/
+*.pyc
+.env
+data/
+models/
+reports/
+predictions/
+mlruns/
+mlartifacts/
+*.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.DS_Store
