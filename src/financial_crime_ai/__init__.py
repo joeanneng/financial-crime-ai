@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from financial-crime-ai!")
+"""Wallet risk analytics on public and synthetic data."""
