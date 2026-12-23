@@ -7,7 +7,7 @@ Turns raw wallet transactions into wallet-level risk features. Synthetic and pub
 ```bash
 uv sync
 uv run python scripts/make_data.py
-uv run python scripts/run_analysis.py
+uv run fincrime data/transactions.csv reports/wallet_features.csv
 ```
 
 Output: `reports/wallet_features.csv`
