@@ -1,11 +1,11 @@
 """Create a fake transaction file. Same seed, same file, every time."""
 
-import csv 
+import csv
 import random
-from datetime import datetime, timedelta 
-from pathlib import Path 
+from datetime import datetime, timedelta
+from pathlib import Path
 
-random.seed(42) 
+random.seed(42)
 wallets = [f"W{i:04d}" for i in range(200)]
 start = datetime(2026, 1, 1)
 out = Path("data/transactions.csv")
@@ -23,4 +23,4 @@ with out.open("w", newline="") as f:
     writer.writerow(["T99998", start.isoformat(), "", "W0002", 10])
     writer.writerow(["T99999", start.isoformat(), "W0001", "W0002", -5])
 
-print(f"Wrote {out}")        
+print(f"Wrote {out}")
